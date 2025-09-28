@@ -1,0 +1,3 @@
+/home/trikshotik/Загрузки/Library-Windows-main/untitled1/cmake-build-debug/CMakeFiles/test.dir
+/home/trikshotik/Загрузки/Library-Windows-main/untitled1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/trikshotik/Загрузки/Library-Windows-main/untitled1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
